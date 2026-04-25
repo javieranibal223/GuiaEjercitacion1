@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "GuiaEjercitacion1 - Javier Anibal Rios/1.0.0": {
+        "runtime": {
+          "GuiaEjercitacion1 - Javier Anibal Rios.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "GuiaEjercitacion1 - Javier Anibal Rios/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

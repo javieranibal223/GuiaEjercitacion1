@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\GuiaEjercitacion1 - Javier Anibal Rios\GuiaEjercitacion1 - Javier Anibal Rios\bin\Debug\net9.0\GuiaEjercitacion1 - Javier Anibal Rios.exe
+C:\Users\User\Desktop\GuiaEjercitacion1 - Javier Anibal Rios\GuiaEjercitacion1 - Javier Anibal Rios\bin\Debug\net9.0\GuiaEjercitacion1 - Javier Anibal Rios.deps.json
+C:\Users\User\Desktop\GuiaEjercitacion1 - Javier Anibal Rios\GuiaEjercitacion1 - Javier Anibal Rios\bin\Debug\net9.0\GuiaEjercitacion1 - Javier Anibal Rios.runtimeconfig.json
+C:\Users\User\Desktop\GuiaEjercitacion1 - Javier Anibal Rios\GuiaEjercitacion1 - Javier Anibal Rios\bin\Debug\net9.0\GuiaEjercitacion1 - Javier Anibal Rios.dll
+C:\Users\User\Desktop\GuiaEjercitacion1 - Javier Anibal Rios\GuiaEjercitacion1 - Javier Anibal Rios\bin\Debug\net9.0\GuiaEjercitacion1 - Javier Anibal Rios.pdb
+C:\Users\User\Desktop\GuiaEjercitacion1 - Javier Anibal Rios\GuiaEjercitacion1 - Javier Anibal Rios\obj\Debug\net9.0\GuiaEjercitacion1 - Javier Anibal Rios.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\GuiaEjercitacion1 - Javier Anibal Rios\GuiaEjercitacion1 - Javier Anibal Rios\obj\Debug\net9.0\GuiaEjercitacion1 - Javier Anibal Rios.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\GuiaEjercitacion1 - Javier Anibal Rios\GuiaEjercitacion1 - Javier Anibal Rios\obj\Debug\net9.0\GuiaEjercitacion1 - Javier Anibal Rios.AssemblyInfo.cs
+C:\Users\User\Desktop\GuiaEjercitacion1 - Javier Anibal Rios\GuiaEjercitacion1 - Javier Anibal Rios\obj\Debug\net9.0\GuiaEjercitacion1 - Javier Anibal Rios.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\GuiaEjercitacion1 - Javier Anibal Rios\GuiaEjercitacion1 - Javier Anibal Rios\obj\Debug\net9.0\GuiaEjercitacion1 - Javier Anibal Rios.dll
+C:\Users\User\Desktop\GuiaEjercitacion1 - Javier Anibal Rios\GuiaEjercitacion1 - Javier Anibal Rios\obj\Debug\net9.0\refint\GuiaEjercitacion1 - Javier Anibal Rios.dll
+C:\Users\User\Desktop\GuiaEjercitacion1 - Javier Anibal Rios\GuiaEjercitacion1 - Javier Anibal Rios\obj\Debug\net9.0\GuiaEjercitacion1 - Javier Anibal Rios.pdb
+C:\Users\User\Desktop\GuiaEjercitacion1 - Javier Anibal Rios\GuiaEjercitacion1 - Javier Anibal Rios\obj\Debug\net9.0\GuiaEjercitacion1 - Javier Anibal Rios.genruntimeconfig.cache
+C:\Users\User\Desktop\GuiaEjercitacion1 - Javier Anibal Rios\GuiaEjercitacion1 - Javier Anibal Rios\obj\Debug\net9.0\ref\GuiaEjercitacion1 - Javier Anibal Rios.dll
